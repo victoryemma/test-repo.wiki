@@ -21,9 +21,9 @@ Is this a joke to you?
 
 See this Demo: 
 <div align="left">
-       <a href="https://www.youtube.com/watch?v=kYY88h5J86A">
-       <img src="https:/">style="width:100%;">
-</a>
+      <a href="https://www.youtube.com/watch?v=kYY88h5J86A">
+     <img src="https://www.youtube.com/watch?vi=kYY88h5J86A/o.jpg" style="width:100%;">
+     </a>
 </div>
 
 
