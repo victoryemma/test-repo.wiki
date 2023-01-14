@@ -21,13 +21,15 @@ Is this a joke to you?
 
 See this Demo: 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=kYY88h5J86A">
-     <img src="https://i.ytimg.com/an_webp/71EZb94AS1k/mqdefault_6s.webp?du=3000&sqp=COzmip4G&rs=AOn4CLCfXOJwI7w95xi4TFwYEUaeLvv0lg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=71EZb94AS1k">
+        <img src="https://i.ytimg.com/an_webp/71EZb94AS1k/mqdefault_6s.webp?du=3000&sqp=COzmip4G&rs=AOn4CLCfXOJwI7w95xi4TFwYEUaeLvv0lg" style="width:100%;">
      </a>
 </div>
 
 
-
+<a>
+  <img /> 
+</a>
 
 
 [toryomaemma@gmail.com](mailto:toryomaemma@gmail.com)
